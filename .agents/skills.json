@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "path": "./skills-main/skills/deprecated"
+    },
+    {
+      "path": "./skills-main/skills/engineering"
+    },
+    {
+      "path": "./skills-main/skills/in-progress"
+    },
+    {
+      "path": "./skills-main/skills/misc"
+    },
+    {
+      "path": "./skills-main/skills/personal"
+    },
+    {
+      "path": "./skills-main/skills/productivity"
+    }
+  ]
+}
